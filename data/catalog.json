@@ -1,0 +1,4065 @@
+{
+  "generatedAt": "2026-12-06T06:32:08.009Z",
+  "sourceVersion": "CN PC 1.0.0.30 / 3217420",
+  "sources": [
+    "https://trovebbs.com",
+    "https://promilia.wiki"
+  ],
+  "records": [
+    {
+      "id": "product-800015",
+      "name": "公正之儀擺件",
+      "originalName": "公正之仪摆件",
+      "kind": "craft",
+      "image": "/images/products/craft/1200019.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800015"
+    },
+    {
+      "id": "product-800016",
+      "name": "木關節岩蹄玩具",
+      "originalName": "木关节岩蹄玩具",
+      "kind": "craft",
+      "image": "/images/products/craft/1200020.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800016"
+    },
+    {
+      "id": "product-800012",
+      "name": "古力爐",
+      "originalName": "古力炉",
+      "kind": "craft",
+      "image": "/images/products/craft/1200016.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "堅岩磚",
+          "originalName": "坚岩砖",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/351001.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800012"
+    },
+    {
+      "id": "product-800003",
+      "name": "皮製加多利擺件",
+      "originalName": "皮制加多利摆件",
+      "kind": "craft",
+      "image": "/images/products/craft/1200003.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "粗糙皮革",
+          "originalName": "粗糙皮革",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/313001.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800003"
+    },
+    {
+      "id": "product-800007",
+      "name": "拼色皮革風景畫",
+      "originalName": "拼色皮革风景画",
+      "kind": "craft",
+      "image": "/images/products/craft/1200007.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "精鞣皮革",
+          "originalName": "精鞣皮革",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/313002.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800007"
+    },
+    {
+      "id": "product-800001",
+      "name": "苗雞木雕",
+      "originalName": "苗鸡木雕",
+      "kind": "craft",
+      "image": "/images/products/craft/1200001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800001"
+    },
+    {
+      "id": "product-800013",
+      "name": "浮音風鈴",
+      "originalName": "浮音风铃",
+      "kind": "craft",
+      "image": "/images/products/craft/1200017.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "風銅錠",
+          "originalName": "风铜锭",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/353000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800013"
+    },
+    {
+      "id": "product-800002",
+      "name": "迷你狼神石俑",
+      "originalName": "迷你狼神石俑",
+      "kind": "craft",
+      "image": "/images/products/craft/1200002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石磚",
+          "originalName": "尘石砖",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/351000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800002"
+    },
+    {
+      "id": "product-800023",
+      "name": "密文環飾",
+      "originalName": "密文环饰",
+      "kind": "craft",
+      "image": "/images/products/craft/1200027.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "密文輪盤",
+          "originalName": "密文轮盘",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302025.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800023"
+    },
+    {
+      "id": "product-800017",
+      "name": "彩窗裝飾",
+      "originalName": "彩窗装饰",
+      "kind": "craft",
+      "image": "/images/products/craft/1200021.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "堅岩磚",
+          "originalName": "坚岩砖",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/351001.webp",
+          "category": "uncategorized"
+        },
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800017"
+    },
+    {
+      "id": "product-800005",
+      "name": "旋轉小馬音樂盒",
+      "originalName": "旋转小马音乐盒",
+      "kind": "craft",
+      "image": "/images/products/craft/1200005.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800005"
+    },
+    {
+      "id": "product-800026",
+      "name": "軟絨圍巾",
+      "originalName": "软绒围巾",
+      "kind": "craft",
+      "image": "/images/products/craft/1200030.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細密軟絨",
+          "originalName": "细密软绒",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302012.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800026"
+    },
+    {
+      "id": "product-800029",
+      "name": "斑斕羽冠",
+      "originalName": "斑斓羽冠",
+      "kind": "craft",
+      "image": "/images/products/craft/1200033.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "斑斕飛羽",
+          "originalName": "斑斓飞羽",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302013.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800029"
+    },
+    {
+      "id": "product-800011",
+      "name": "森鏡木鼓",
+      "originalName": "森镜木鼓",
+      "kind": "craft",
+      "image": "/images/products/craft/1200015.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "粗糙皮革",
+          "originalName": "粗糙皮革",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/313001.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800011"
+    },
+    {
+      "id": "product-800024",
+      "name": "新芽塔香",
+      "originalName": "新芽塔香",
+      "kind": "craft",
+      "image": "/images/products/craft/1200028.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "本質之砂",
+          "originalName": "本质之砂",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302023.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "堅岩磚",
+          "originalName": "坚岩砖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/351001.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800024"
+    },
+    {
+      "id": "product-800021",
+      "name": "輕羽冠",
+      "originalName": "轻羽冠",
+      "kind": "craft",
+      "image": "/images/products/craft/1200025.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "青銅錠",
+          "originalName": "青铜锭",
+          "quantity": 4,
+          "affectsQuality": false,
+          "image": "/images/materials/353016.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800021"
+    },
+    {
+      "id": "product-800028",
+      "name": "鋒喙契印",
+      "originalName": "锋喙契印",
+      "kind": "craft",
+      "image": "/images/products/craft/1200032.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "鋒銳利喙",
+          "originalName": "锋锐利喙",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302020.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800028"
+    },
+    {
+      "id": "product-800025",
+      "name": "凝質晶球",
+      "originalName": "凝质晶球",
+      "kind": "craft",
+      "image": "/images/products/craft/1200029.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "元素凝質",
+          "originalName": "元素凝质",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302026.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800025"
+    },
+    {
+      "id": "product-800022",
+      "name": "凝輝吊墜",
+      "originalName": "凝辉吊坠",
+      "kind": "craft",
+      "image": "/images/products/craft/1200026.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "凝形晶核",
+          "originalName": "凝形晶核",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302024.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "風銅礦",
+          "originalName": "风铜矿",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/303000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800022"
+    },
+    {
+      "id": "product-800018",
+      "name": "雕花首飾盒",
+      "originalName": "雕花首饰盒",
+      "kind": "craft",
+      "image": "/images/products/craft/1200022.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石磚",
+          "originalName": "尘石砖",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/351000.webp",
+          "category": "uncategorized"
+        },
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800018"
+    },
+    {
+      "id": "product-800008",
+      "name": "鐵藝花園雕塑",
+      "originalName": "铁艺花园雕塑",
+      "kind": "craft",
+      "image": "/images/products/craft/1200008.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800008"
+    },
+    {
+      "id": "product-800027",
+      "name": "靈角擺飾",
+      "originalName": "灵角摆饰",
+      "kind": "craft",
+      "image": "/images/products/craft/1200031.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "獸靈之角",
+          "originalName": "兽灵之角",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302019.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-800027"
+    },
+    {
+      "id": "food-9005601",
+      "name": "三花露",
+      "originalName": "三花露",
+      "kind": "food",
+      "image": "/images/products/food/9005601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金露花",
+          "originalName": "金露花",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/314001.webp",
+          "category": "food"
+        },
+        {
+          "name": "嵐靈花",
+          "originalName": "岚灵花",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/314002.webp",
+          "category": "food"
+        },
+        {
+          "name": "飛燕花",
+          "originalName": "飞燕花",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/314003.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://trovebbs.com/recipe/9005601/"
+    },
+    {
+      "id": "food-9000601",
+      "name": "大塊頭炭烤肉",
+      "originalName": "大块头炭烤肉",
+      "kind": "food",
+      "image": "/images/products/food/9000601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000601/"
+    },
+    {
+      "id": "food-9002901",
+      "name": "小份波波餅",
+      "originalName": "小份波波饼",
+      "kind": "food",
+      "image": "/images/products/food/9002901.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002901/"
+    },
+    {
+      "id": "food-9006301",
+      "name": "友愛糰子",
+      "originalName": "友爱团子",
+      "kind": "food",
+      "image": "/images/products/food/9006301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9006301/"
+    },
+    {
+      "id": "food-9005801",
+      "name": "火辣辣辣紅果",
+      "originalName": "火辣辣辣红果",
+      "kind": "food",
+      "image": "/images/products/food/9005801.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒",
+          "originalName": "狼椒",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400701.webp",
+          "category": "food"
+        },
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "紅果",
+          "originalName": "红果",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/306000.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9005801/"
+    },
+    {
+      "id": "food-9001001",
+      "name": "奶香薯泥",
+      "originalName": "奶香薯泥",
+      "kind": "food",
+      "image": "/images/products/food/9001001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯泥",
+          "originalName": "新月薯泥",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001001/"
+    },
+    {
+      "id": "food-9004601",
+      "name": "汁汁燉肉",
+      "originalName": "汁汁炖肉",
+      "kind": "food",
+      "image": "/images/products/food/9004601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        },
+        {
+          "name": "飛燕花",
+          "originalName": "飞燕花",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/314003.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9004601/"
+    },
+    {
+      "id": "food-9000201",
+      "name": "玉米煎餅",
+      "originalName": "玉米煎饼",
+      "kind": "food",
+      "image": "/images/products/food/9000201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "豐盈玉米",
+          "originalName": "丰盈玉米",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400301.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000201/"
+    },
+    {
+      "id": "food-9002101",
+      "name": "甘味醬菜",
+      "originalName": "甘味酱菜",
+      "kind": "food",
+      "image": "/images/products/food/9002101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "脆心紅蘿",
+          "originalName": "脆心红萝",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002101/"
+    },
+    {
+      "id": "food-9000701",
+      "name": "卷卷蛋餅",
+      "originalName": "卷卷蛋饼",
+      "kind": "food",
+      "image": "/images/products/food/9000701.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "鹽",
+          "originalName": "盐",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353006.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000701/"
+    },
+    {
+      "id": "food-9006401",
+      "name": "幸運甜糕",
+      "originalName": "幸运甜糕",
+      "kind": "food",
+      "image": "/images/products/food/9006401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9006401/"
+    },
+    {
+      "id": "food-9004501",
+      "name": "金紅蜜語",
+      "originalName": "金红蜜语",
+      "kind": "food",
+      "image": "/images/products/food/9004501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅果",
+          "originalName": "红果",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/306000.webp",
+          "category": "food"
+        },
+        {
+          "name": "金露花",
+          "originalName": "金露花",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/314001.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://trovebbs.com/recipe/9004501/"
+    },
+    {
+      "id": "food-9007501",
+      "name": "金麥奶早餐",
+      "originalName": "金麦奶早餐",
+      "kind": "food",
+      "image": "/images/products/food/9007501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "新月薯泥",
+          "originalName": "新月薯泥",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/1400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9007501/"
+    },
+    {
+      "id": "food-9002601",
+      "name": "金麥腿扒千層",
+      "originalName": "金麦腿扒千层",
+      "kind": "food",
+      "image": "/images/products/food/9002601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "派派粉",
+          "originalName": "派派粉",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "新月薯泥",
+          "originalName": "新月薯泥",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002601/"
+    },
+    {
+      "id": "food-9000101",
+      "name": "金麥麵包",
+      "originalName": "金麦面包",
+      "kind": "food",
+      "image": "/images/products/food/9000101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000101/"
+    },
+    {
+      "id": "food-9003301",
+      "name": "南瓜傑克蛋糕",
+      "originalName": "南瓜杰克蛋糕",
+      "kind": "food",
+      "image": "/images/products/food/9003301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "金沙南瓜",
+          "originalName": "金沙南瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400901.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003301/"
+    },
+    {
+      "id": "food-9004201",
+      "name": "星臨者素肉丸",
+      "originalName": "星临者素肉丸",
+      "kind": "food",
+      "image": "/images/products/food/9004201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "紅茄",
+          "originalName": "红茄",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "狼椒",
+          "originalName": "狼椒",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/400701.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9004201/"
+    },
+    {
+      "id": "food-9004901",
+      "name": "派派酥",
+      "originalName": "派派酥",
+      "kind": "food",
+      "image": "/images/products/food/9004901.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "派派",
+          "originalName": "派派",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/401001.webp",
+          "category": "food"
+        },
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9004901/"
+    },
+    {
+      "id": "food-9005101",
+      "name": "珍珠薯泥",
+      "originalName": "珍珠薯泥",
+      "kind": "food",
+      "image": "/images/products/food/9005101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "新月薯泥",
+          "originalName": "新月薯泥",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9005101/"
+    },
+    {
+      "id": "food-9003501",
+      "name": "秋日田園派",
+      "originalName": "秋日田园派",
+      "kind": "food",
+      "image": "/images/products/food/9003501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金沙南瓜",
+          "originalName": "金沙南瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400901.webp",
+          "category": "food"
+        },
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003501/"
+    },
+    {
+      "id": "food-9001101",
+      "name": "紅茄汁",
+      "originalName": "红茄汁",
+      "kind": "food",
+      "image": "/images/products/food/9001101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001101/"
+    },
+    {
+      "id": "food-9006701",
+      "name": "紅茄烘蛋",
+      "originalName": "红茄烘蛋",
+      "kind": "food",
+      "image": "/images/products/food/9006701.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "派派粉",
+          "originalName": "派派粉",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/1400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "鹽",
+          "originalName": "盐",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353006.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9006701/"
+    },
+    {
+      "id": "food-9004301",
+      "name": "紅茄蜜",
+      "originalName": "红茄蜜",
+      "kind": "food",
+      "image": "/images/products/food/9004301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄",
+          "originalName": "红茄",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9004301/"
+    },
+    {
+      "id": "food-9001501",
+      "name": "紅燴肉排",
+      "originalName": "红烩肉排",
+      "kind": "food",
+      "image": "/images/products/food/9001501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001501/"
+    },
+    {
+      "id": "food-9002501",
+      "name": "紅蘿排骨湯",
+      "originalName": "红萝排骨汤",
+      "kind": "food",
+      "image": "/images/products/food/9002501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "脆心紅蘿",
+          "originalName": "脆心红萝",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002501/"
+    },
+    {
+      "id": "food-9001201",
+      "name": "茄紅肉丸",
+      "originalName": "茄红肉丸",
+      "kind": "food",
+      "image": "/images/products/food/9001201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "鹽",
+          "originalName": "盐",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353006.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001201/"
+    },
+    {
+      "id": "food-9003101",
+      "name": "風拂麥田",
+      "originalName": "风拂麦田",
+      "kind": "food",
+      "image": "/images/products/food/9003101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003101/"
+    },
+    {
+      "id": "food-9004801",
+      "name": "飛燕舒芙蕾",
+      "originalName": "飞燕舒芙蕾",
+      "kind": "food",
+      "image": "/images/products/food/9004801.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "飛燕花",
+          "originalName": "飞燕花",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/314003.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://trovebbs.com/recipe/9004801/"
+    },
+    {
+      "id": "food-9001801",
+      "name": "夏露露風味烤串",
+      "originalName": "夏露露风味烤串",
+      "kind": "food",
+      "image": "/images/products/food/9001801.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001801/"
+    },
+    {
+      "id": "food-9003401",
+      "name": "浮浮雲朵糖",
+      "originalName": "浮浮云朵糖",
+      "kind": "food",
+      "image": "/images/products/food/9003401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "水靈瓜",
+          "originalName": "水灵瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400801.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003401/"
+    },
+    {
+      "id": "food-9001701",
+      "name": "狼牙月薯",
+      "originalName": "狼牙月薯",
+      "kind": "food",
+      "image": "/images/products/food/9001701.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001701/"
+    },
+    {
+      "id": "food-9003001",
+      "name": "清爽沙拉",
+      "originalName": "清爽沙拉",
+      "kind": "food",
+      "image": "/images/products/food/9003001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003001/"
+    },
+    {
+      "id": "food-9002701",
+      "name": "蛋燒滿味",
+      "originalName": "蛋烧满味",
+      "kind": "food",
+      "image": "/images/products/food/9002701.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "紅茄",
+          "originalName": "红茄",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        },
+        {
+          "name": "飛燕花",
+          "originalName": "飞燕花",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/314003.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002701/"
+    },
+    {
+      "id": "food-9006201",
+      "name": "滋滋鹽焗肉",
+      "originalName": "滋滋盐焗肉",
+      "kind": "food",
+      "image": "/images/products/food/9006201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "鹽",
+          "originalName": "盐",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353006.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://trovebbs.com/recipe/9006201/"
+    },
+    {
+      "id": "food-9005301",
+      "name": "跑得快",
+      "originalName": "跑得快",
+      "kind": "food",
+      "image": "/images/products/food/9005301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的禽肉",
+          "originalName": "新鲜的禽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308003.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9005301/"
+    },
+    {
+      "id": "food-9003601",
+      "name": "圓滾滾南瓜包",
+      "originalName": "圆滚滚南瓜包",
+      "kind": "food",
+      "image": "/images/products/food/9003601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金沙南瓜",
+          "originalName": "金沙南瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400901.webp",
+          "category": "food"
+        },
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003601/"
+    },
+    {
+      "id": "food-9001601",
+      "name": "新月燉肉",
+      "originalName": "新月炖肉",
+      "kind": "food",
+      "image": "/images/products/food/9001601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯泥",
+          "originalName": "新月薯泥",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001601/"
+    },
+    {
+      "id": "food-9001401",
+      "name": "暖洋洋燉菜",
+      "originalName": "暖洋洋炖菜",
+      "kind": "food",
+      "image": "/images/products/food/9001401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "玉米粉",
+          "originalName": "玉米粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400501.webp",
+          "category": "food"
+        },
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "狼椒粉",
+          "originalName": "狼椒粉",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9001401/"
+    },
+    {
+      "id": "food-9000401",
+      "name": "禽肉捲餅",
+      "originalName": "禽肉卷饼",
+      "kind": "food",
+      "image": "/images/products/food/9000401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "豐盈玉米",
+          "originalName": "丰盈玉米",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的禽肉",
+          "originalName": "新鲜的禽肉",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308003.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000401/"
+    },
+    {
+      "id": "food-9007401",
+      "name": "蜂蜜鬆餅",
+      "originalName": "蜂蜜松饼",
+      "kind": "food",
+      "image": "/images/products/food/9007401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 5,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的蛋",
+          "originalName": "新鲜的蛋",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308009.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9007401/"
+    },
+    {
+      "id": "food-9005701",
+      "name": "隔夜金麥",
+      "originalName": "隔夜金麦",
+      "kind": "food",
+      "image": "/images/products/food/9005701.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "派派粉",
+          "originalName": "派派粉",
+          "quantity": 1,
+          "affectsQuality": true,
+          "image": "/images/materials/1400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9005701/"
+    },
+    {
+      "id": "food-9005501",
+      "name": "蜜汁新月薯",
+      "originalName": "蜜汁新月薯",
+      "kind": "food",
+      "image": "/images/products/food/9005501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "蜜汁",
+          "originalName": "蜜汁",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360005.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9005501/"
+    },
+    {
+      "id": "food-9006001",
+      "name": "穀倉滿溢",
+      "originalName": "谷仓满溢",
+      "kind": "food",
+      "image": "/images/products/food/9006001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "豐盈玉米",
+          "originalName": "丰盈玉米",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400301.webp",
+          "category": "food"
+        },
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        },
+        {
+          "name": "金沙南瓜",
+          "originalName": "金沙南瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400901.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9006001/"
+    },
+    {
+      "id": "food-9002401",
+      "name": "濃郁茄汁燴麵",
+      "originalName": "浓郁茄汁烩面",
+      "kind": "food",
+      "image": "/images/products/food/9002401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "飛燕花",
+          "originalName": "飞燕花",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/314003.webp",
+          "category": "food"
+        },
+        {
+          "name": "醇厚的奶",
+          "originalName": "醇厚的奶",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308010.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9002401/"
+    },
+    {
+      "id": "food-9004001",
+      "name": "璐璐卡愛心藥膳(改)",
+      "originalName": "璐璐卡爱心药膳(改)",
+      "kind": "food",
+      "image": "/images/products/food/9004001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "苦陽果",
+          "originalName": "苦阳果",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/306002.webp",
+          "category": "food"
+        },
+        {
+          "name": "汁石",
+          "originalName": "汁石",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/306004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://trovebbs.com/recipe/9004001/"
+    },
+    {
+      "id": "food-9004101",
+      "name": "璐璐卡營養餐",
+      "originalName": "璐璐卡营养餐",
+      "kind": "food",
+      "image": "/images/products/food/9004101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "脆心紅蘿",
+          "originalName": "脆心红萝",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的獸肉",
+          "originalName": "新鲜的兽肉",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/308000.webp",
+          "category": "food"
+        },
+        {
+          "name": "紅果",
+          "originalName": "红果",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/306000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9004101/"
+    },
+    {
+      "id": "food-9003201",
+      "name": "豐獲恩典",
+      "originalName": "丰获恩典",
+      "kind": "food",
+      "image": "/images/products/food/9003201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄醬",
+          "originalName": "红茄酱",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/1400401.webp",
+          "category": "food"
+        },
+        {
+          "name": "糖心包菜",
+          "originalName": "糖心包菜",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/400601.webp",
+          "category": "food"
+        },
+        {
+          "name": "金麥麵粉",
+          "originalName": "金麦面粉",
+          "quantity": 4,
+          "affectsQuality": true,
+          "image": "/images/materials/1400101.webp",
+          "category": "food"
+        },
+        {
+          "name": "新鮮的禽肉",
+          "originalName": "新鲜的禽肉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/308003.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003201/"
+    },
+    {
+      "id": "food-9003901",
+      "name": "雙色派派糖",
+      "originalName": "双色派派糖",
+      "kind": "food",
+      "image": "/images/products/food/9003901.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金沙南瓜",
+          "originalName": "金沙南瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400901.webp",
+          "category": "food"
+        },
+        {
+          "name": "水靈瓜",
+          "originalName": "水灵瓜",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/400801.webp",
+          "category": "food"
+        },
+        {
+          "name": "派派",
+          "originalName": "派派",
+          "quantity": 2,
+          "affectsQuality": true,
+          "image": "/images/materials/401001.webp",
+          "category": "food"
+        },
+        {
+          "name": "白糖",
+          "originalName": "白糖",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/360004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9003901/"
+    },
+    {
+      "id": "food-9000301",
+      "name": "驚奇爆谷",
+      "originalName": "惊奇爆谷",
+      "kind": "food",
+      "image": "/images/products/food/9000301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "豐盈玉米",
+          "originalName": "丰盈玉米",
+          "quantity": 6,
+          "affectsQuality": true,
+          "image": "/images/materials/400301.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/9000301/"
+    },
+    {
+      "id": "product-1800003",
+      "name": "「孢子快跑解毒瓶」",
+      "originalName": "「孢子快跑解毒瓶」",
+      "kind": "ingredient",
+      "image": "/images/materials/3100004.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "苦陽果",
+          "originalName": "苦阳果",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/306002.webp",
+          "category": "food"
+        },
+        {
+          "name": "桃荔子",
+          "originalName": "桃荔子",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/306003.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "紅果",
+          "originalName": "红果",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/306000.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800003"
+    },
+    {
+      "id": "product-309002",
+      "name": "月麻布",
+      "originalName": "月麻布",
+      "kind": "ingredient",
+      "image": "/images/materials/313013.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "月麻",
+          "originalName": "月麻",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/305901.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-309002"
+    },
+    {
+      "id": "product-1800008",
+      "name": "世界樹聖楔",
+      "originalName": "世界树圣楔",
+      "kind": "ingredient",
+      "image": "/images/materials/3100009.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "星引樹木材",
+          "originalName": "星引树木材",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/3100013.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "純淨水晶",
+          "originalName": "纯净水晶",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/3100016.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800008"
+    },
+    {
+      "id": "product-501005",
+      "name": "出眾的星結卡",
+      "originalName": "出众的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000008.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "月麻布",
+          "originalName": "月麻布",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/313013.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "青銅錠",
+          "originalName": "青铜锭",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/353016.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501005"
+    },
+    {
+      "id": "product-502001",
+      "name": "未開封的平凡記憶",
+      "originalName": "未开封的平凡记忆",
+      "kind": "ingredient",
+      "image": "/images/materials/1810001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "風銅錠",
+          "originalName": "风铜锭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353000.webp",
+          "category": "mineral"
+        },
+        {
+          "name": "追憶的絲緒",
+          "originalName": "追忆的丝绪",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/1820001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-502001"
+    },
+    {
+      "id": "product-502003",
+      "name": "未開封的珍貴記憶",
+      "originalName": "未开封的珍贵记忆",
+      "kind": "ingredient",
+      "image": "/images/materials/1810003.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "追憶的絲緒",
+          "originalName": "追忆的丝绪",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/1820001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-502003"
+    },
+    {
+      "id": "product-502002",
+      "name": "未開封的特別記憶",
+      "originalName": "未开封的特别记忆",
+      "kind": "ingredient",
+      "image": "/images/materials/1810002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        },
+        {
+          "name": "追憶的絲緒",
+          "originalName": "追忆的丝绪",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/1820001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-502002"
+    },
+    {
+      "id": "food-1400501",
+      "name": "玉米粉",
+      "originalName": "玉米粉",
+      "kind": "ingredient",
+      "image": "/images/materials/1400501.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "豐盈玉米",
+          "originalName": "丰盈玉米",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/400301.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400501/"
+    },
+    {
+      "id": "product-307001",
+      "name": "完整的獸皮",
+      "originalName": "完整的兽皮",
+      "kind": "ingredient",
+      "image": "/images/materials/302002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "破損的獸皮",
+          "originalName": "破损的兽皮",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/302001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "星質原液",
+          "originalName": "星质原液",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/302011.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-307001"
+    },
+    {
+      "id": "product-501007",
+      "name": "卓然的星結卡",
+      "originalName": "卓然的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000006.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 25,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "雲棉布",
+          "originalName": "云棉布",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/313011.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501007"
+    },
+    {
+      "id": "product-501002",
+      "name": "奇特的星結卡",
+      "originalName": "奇特的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "纖維",
+          "originalName": "纤维",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/317001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501002"
+    },
+    {
+      "id": "product-501001",
+      "name": "的星結卡",
+      "originalName": "的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "普通"
+      ],
+      "source": "https://promilia.wiki/home/product-501001"
+    },
+    {
+      "id": "product-304005",
+      "name": "空鐵錠",
+      "originalName": "空铁锭",
+      "kind": "ingredient",
+      "image": "/images/materials/353005.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "空鐵礦",
+          "originalName": "空铁矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303007.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "木炭",
+          "originalName": "木炭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350006.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-304005"
+    },
+    {
+      "id": "product-303003",
+      "name": "空鐵礦",
+      "originalName": "空铁矿",
+      "kind": "ingredient",
+      "image": "/images/materials/303007.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "鏡鐵礦",
+          "originalName": "镜铁矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303004.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-303003"
+    },
+    {
+      "id": "food-1400101",
+      "name": "金麥麵粉",
+      "originalName": "金麦面粉",
+      "kind": "ingredient",
+      "image": "/images/materials/1400101.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "金麥",
+          "originalName": "金麦",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/400101.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400101/"
+    },
+    {
+      "id": "product-304006",
+      "name": "青銅錠",
+      "originalName": "青铜锭",
+      "kind": "ingredient",
+      "image": "/images/materials/353016.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "閃錫礦",
+          "originalName": "闪锡矿",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/303001.webp",
+          "category": "mineral"
+        },
+        {
+          "name": "木炭",
+          "originalName": "木炭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350006.webp",
+          "category": "wood"
+        },
+        {
+          "name": "風銅礦",
+          "originalName": "风铜矿",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/303000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-304006"
+    },
+    {
+      "id": "food-1400601",
+      "name": "派派粉",
+      "originalName": "派派粉",
+      "kind": "ingredient",
+      "image": "/images/materials/1400601.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "派派",
+          "originalName": "派派",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/401001.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400601/"
+    },
+    {
+      "id": "product-1800001",
+      "name": "玻璃鏡片",
+      "originalName": "玻璃镜片",
+      "kind": "ingredient",
+      "image": "/images/materials/3100001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        },
+        {
+          "name": "纖維",
+          "originalName": "纤维",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/317001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800001"
+    },
+    {
+      "id": "product-501004",
+      "name": "珍貴的星結卡",
+      "originalName": "珍贵的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000003.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "月麻布",
+          "originalName": "月麻布",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/313013.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "青銅錠",
+          "originalName": "青铜锭",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353016.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501004"
+    },
+    {
+      "id": "food-1400401",
+      "name": "紅茄醬",
+      "originalName": "红茄酱",
+      "kind": "ingredient",
+      "image": "/images/materials/1400401.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "紅茄",
+          "originalName": "红茄",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/400501.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400401/"
+    },
+    {
+      "id": "product-304001",
+      "name": "風銅錠",
+      "originalName": "风铜锭",
+      "kind": "ingredient",
+      "image": "/images/materials/353000.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "風銅礦",
+          "originalName": "风铜矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303000.webp",
+          "category": "mineral"
+        },
+        {
+          "name": "木炭",
+          "originalName": "木炭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350006.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-304001"
+    },
+    {
+      "id": "product-1800005",
+      "name": "夏露露村祭祀武器",
+      "originalName": "夏露露村祭祀武器",
+      "kind": "ingredient",
+      "image": "/images/materials/3100006.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "星引樹木材",
+          "originalName": "星引树木材",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/3100013.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800005"
+    },
+    {
+      "id": "product-1800006",
+      "name": "夏露露村儀式篝火",
+      "originalName": "夏露露村仪式篝火",
+      "kind": "ingredient",
+      "image": "/images/materials/3100007.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "焰羽樹樹葉",
+          "originalName": "焰羽树树叶",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/3100014.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800006"
+    },
+    {
+      "id": "product-180100",
+      "name": "恩贊星律羅盤",
+      "originalName": "恩赞星律罗盘",
+      "kind": "ingredient",
+      "image": "/images/materials/1830001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 20,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "青銅錠",
+          "originalName": "青铜锭",
+          "quantity": 20,
+          "affectsQuality": false,
+          "image": "/images/materials/353016.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180100"
+    },
+    {
+      "id": "food-1400301",
+      "name": "狼椒粉",
+      "originalName": "狼椒粉",
+      "kind": "ingredient",
+      "image": "/images/materials/1400301.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "狼椒",
+          "originalName": "狼椒",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/400701.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400301/"
+    },
+    {
+      "id": "product-1600023",
+      "name": "祖靈之雨",
+      "originalName": "祖灵之雨",
+      "kind": "ingredient",
+      "image": "/images/materials/2020002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "汁石",
+          "originalName": "汁石",
+          "quantity": 4,
+          "affectsQuality": false,
+          "image": "/images/materials/306004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1600023"
+    },
+    {
+      "id": "product-1600022",
+      "name": "祖靈水滴",
+      "originalName": "祖灵水滴",
+      "kind": "ingredient",
+      "image": "/images/materials/2020001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "汁石",
+          "originalName": "汁石",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/306004.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1600022"
+    },
+    {
+      "id": "product-303001",
+      "name": "閃錫礦",
+      "originalName": "闪锡矿",
+      "kind": "ingredient",
+      "image": "/images/materials/303001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "風銅礦",
+          "originalName": "风铜矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-303001"
+    },
+    {
+      "id": "product-501006",
+      "name": "閃耀的星結卡",
+      "originalName": "闪耀的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000004.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 15,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "雲棉布",
+          "originalName": "云棉布",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/313011.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501006"
+    },
+    {
+      "id": "product-305001",
+      "name": "堅岩",
+      "originalName": "坚岩",
+      "kind": "ingredient",
+      "image": "/images/materials/301001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 6,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-305001"
+    },
+    {
+      "id": "product-306002",
+      "name": "堅岩磚",
+      "originalName": "坚岩砖",
+      "kind": "ingredient",
+      "image": "/images/materials/351001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "堅岩",
+          "originalName": "坚岩",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/301001.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-306002"
+    },
+    {
+      "id": "product-308001",
+      "name": "粗糙皮革",
+      "originalName": "粗糙皮革",
+      "kind": "ingredient",
+      "image": "/images/materials/313001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "破損的獸皮",
+          "originalName": "破损的兽皮",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/302001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-308001"
+    },
+    {
+      "id": "product-303004",
+      "name": "細碎的星結之輝",
+      "originalName": "细碎的星结之辉",
+      "kind": "ingredient",
+      "image": "/images/materials/312001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 15,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-303004"
+    },
+    {
+      "id": "product-302001",
+      "name": "軟木板",
+      "originalName": "软木板",
+      "kind": "ingredient",
+      "image": "/images/materials/350000.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-302001"
+    },
+    {
+      "id": "product-180009",
+      "name": "尋識圖騰（大）",
+      "originalName": "寻识图腾（大）",
+      "kind": "ingredient",
+      "image": "/images/materials/1800006.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "青銅錠",
+          "originalName": "青铜锭",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/353016.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180009"
+    },
+    {
+      "id": "product-180010",
+      "name": "尋識圖騰（小）",
+      "originalName": "寻识图腾（小）",
+      "kind": "ingredient",
+      "image": "/images/materials/1800007.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木板",
+          "originalName": "软木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350000.webp",
+          "category": "wood"
+        },
+        {
+          "name": "風銅錠",
+          "originalName": "风铜锭",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/353000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180010"
+    },
+    {
+      "id": "product-501009",
+      "name": "無瑕的星結卡",
+      "originalName": "无瑕的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000009.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 40,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "雲棉布",
+          "originalName": "云棉布",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/313011.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501009"
+    },
+    {
+      "id": "product-301001",
+      "name": "硬木",
+      "originalName": "硬木",
+      "kind": "ingredient",
+      "image": "/images/materials/300001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "軟木",
+          "originalName": "软木",
+          "quantity": 6,
+          "affectsQuality": false,
+          "image": "/images/materials/300000.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-301001"
+    },
+    {
+      "id": "product-302002",
+      "name": "硬木板",
+      "originalName": "硬木板",
+      "kind": "ingredient",
+      "image": "/images/materials/350001.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木",
+          "originalName": "硬木",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/300001.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-302002"
+    },
+    {
+      "id": "product-309001",
+      "name": "雲棉布",
+      "originalName": "云棉布",
+      "kind": "ingredient",
+      "image": "/images/materials/313011.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "雲棉",
+          "originalName": "云棉",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/305902.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-309001"
+    },
+    {
+      "id": "product-180013",
+      "name": "感應行燈（大）",
+      "originalName": "感应行灯（大）",
+      "kind": "ingredient",
+      "image": "/images/materials/1800008.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 10,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180013"
+    },
+    {
+      "id": "product-180014",
+      "name": "感應行燈（小）",
+      "originalName": "感应行灯（小）",
+      "kind": "ingredient",
+      "image": "/images/materials/1800009.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 5,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180014"
+    },
+    {
+      "id": "food-1400201",
+      "name": "新月薯泥",
+      "originalName": "新月薯泥",
+      "kind": "ingredient",
+      "image": "/images/materials/1400201.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "新月薯",
+          "originalName": "新月薯",
+          "quantity": 3,
+          "affectsQuality": true,
+          "image": "/images/materials/400201.webp",
+          "category": "food"
+        }
+      ],
+      "qualities": [
+        "普通",
+        "優質",
+        "卓越",
+        "完美",
+        "臻品"
+      ],
+      "source": "https://trovebbs.com/recipe/1400201/"
+    },
+    {
+      "id": "product-306001",
+      "name": "塵石磚",
+      "originalName": "尘石砖",
+      "kind": "ingredient",
+      "image": "/images/materials/351000.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-306001"
+    },
+    {
+      "id": "product-501003",
+      "name": "精美的星結卡",
+      "originalName": "精美的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000007.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "纖維",
+          "originalName": "纤维",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/317001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "風銅礦",
+          "originalName": "风铜矿",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/303000.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501003"
+    },
+    {
+      "id": "product-308002",
+      "name": "精鞣皮革",
+      "originalName": "精鞣皮革",
+      "kind": "ingredient",
+      "image": "/images/materials/313002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "完整的獸皮",
+          "originalName": "完整的兽皮",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/302002.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-308002"
+    },
+    {
+      "id": "product-1800004",
+      "name": "黏黏球彈",
+      "originalName": "黏黏球弹",
+      "kind": "ingredient",
+      "image": "/images/materials/3100005.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "瑪姆漿果",
+          "originalName": "玛姆浆果",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/3100012.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "纖維",
+          "originalName": "纤维",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/317001.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-1800004"
+    },
+    {
+      "id": "product-180101",
+      "name": "豐壤星律羅盤",
+      "originalName": "丰壤星律罗盘",
+      "kind": "ingredient",
+      "image": "/images/materials/1830002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "硬木板",
+          "originalName": "硬木板",
+          "quantity": 20,
+          "affectsQuality": false,
+          "image": "/images/materials/350001.webp",
+          "category": "wood"
+        },
+        {
+          "name": "空鐵錠",
+          "originalName": "空铁锭",
+          "quantity": 20,
+          "affectsQuality": false,
+          "image": "/images/materials/353005.webp",
+          "category": "kibo"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-180101"
+    },
+    {
+      "id": "product-501008",
+      "name": "鎏光的星結卡",
+      "originalName": "鎏光的星结卡",
+      "kind": "ingredient",
+      "image": "/images/materials/1000005.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "細碎的星結之輝",
+          "originalName": "细碎的星结之辉",
+          "quantity": 30,
+          "affectsQuality": false,
+          "image": "/images/materials/312001.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "雲棉布",
+          "originalName": "云棉布",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/313011.webp",
+          "category": "kibo"
+        },
+        {
+          "name": "鏡鐵錠",
+          "originalName": "镜铁锭",
+          "quantity": 2,
+          "affectsQuality": false,
+          "image": "/images/materials/353002.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-501008"
+    },
+    {
+      "id": "product-304003",
+      "name": "鏡鐵錠",
+      "originalName": "镜铁锭",
+      "kind": "ingredient",
+      "image": "/images/materials/353002.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "鏡鐵礦",
+          "originalName": "镜铁矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303004.webp",
+          "category": "mineral"
+        },
+        {
+          "name": "木炭",
+          "originalName": "木炭",
+          "quantity": 1,
+          "affectsQuality": false,
+          "image": "/images/materials/350006.webp",
+          "category": "wood"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-304003"
+    },
+    {
+      "id": "product-303002",
+      "name": "鏡鐵礦",
+      "originalName": "镜铁矿",
+      "kind": "ingredient",
+      "image": "/images/materials/303004.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "閃錫礦",
+          "originalName": "闪锡矿",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/303001.webp",
+          "category": "mineral"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-303002"
+    },
+    {
+      "id": "product-400701",
+      "name": "鹽",
+      "originalName": "盐",
+      "kind": "ingredient",
+      "image": "/images/materials/353006.webp",
+      "quantity": 1,
+      "materials": [
+        {
+          "name": "塵石",
+          "originalName": "尘石",
+          "quantity": 3,
+          "affectsQuality": false,
+          "image": "/images/materials/301000.webp",
+          "category": "uncategorized"
+        }
+      ],
+      "qualities": [
+        "單一"
+      ],
+      "source": "https://promilia.wiki/home/product-400701"
+    }
+  ],
+  "mineralBonusMaterials": [
+    "風銅礦",
+    "閃錫礦",
+    "鏡鐵礦"
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143f68">
+  <meta name="description" content="用材料反查藍色星原可製作的料理與工藝商品。">
+  <title>星原行商筆記｜材料反查料理與商品</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="星原行商筆記首頁"><span class="brand-mark">✦</span><span>星原行商筆記</span></a>
+      <span class="top-note">材料 → 製作路徑 → 成品</span>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <span class="eyebrow">PROMILIA MERCHANT NOTES</span>
+          <h1 id="hero-title">手上有什麼材料？<br><em>看看能做什麼。</em></h1>
+          <p>輸入原料或加工品，快速找出相關的料理與工藝商品。配方品質已合併，每項材料的用量仍會顯示。</p>
+          <div class="search-box" id="search-box">
+            <label for="material-input">從材料開始搜尋</label>
+            <div class="input-row"><span class="search-icon" aria-hidden="true">⌕</span><input id="material-input" type="search" placeholder="例如：狼椒、金麥、軟木板" autocomplete="off" aria-controls="suggestions" aria-expanded="false"><button id="clear-search" type="button" hidden>清除</button></div>
+            <div id="suggestions" class="suggestions" role="listbox" hidden></div>
+          </div>
+          <div id="selected-materials" class="selected-materials" aria-live="polite"></div>
+          <details class="material-browser" id="material-browser"><summary>展開材料清單 <span id="base-count"></span></summary><div id="base-materials" class="base-materials"></div></details>
+          <div class="category-picker"><span>依素材分類</span><div id="category-list" class="category-list" role="group" aria-label="素材分類"><button type="button" data-category="wood" aria-pressed="false">木頭</button><button type="button" data-category="food" aria-pressed="false">料理素材</button><button type="button" data-category="mineral" aria-pressed="false">礦物 <small>3 種</small></button><button type="button" data-category="kibo" aria-pressed="false">奇波素材</button></div></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-star">✦</div><div class="art-card card-a">🌾</div><div class="art-card card-b">🍲</div><div class="art-card card-c">🪘</div><div class="art-line line-a"></div><div class="art-line line-b"></div></div>
+      </section>
+      <section class="workspace" aria-labelledby="results-title">
+        <div class="section-heading"><div><span class="eyebrow dark">RECIPE INDEX</span><h2 id="results-title">可製作的成品</h2><p id="result-summary">正在載入配方資料…</p></div><div class="data-stamp" id="data-stamp"></div></div>
+        <div class="toolbar" id="results-toolbar" hidden><div class="tabs" role="group" aria-label="成品分類"><button type="button" class="tab active" data-kind="all">全部 <span id="all-count"></span></button><button type="button" class="tab" data-kind="food">料理 <span id="food-count"></span></button><button type="button" class="tab" data-kind="craft">工藝商品 <span id="craft-count"></span></button></div><label class="match-switch" id="match-switch" hidden><input type="checkbox" id="match-all">符合所有已選材料</label></div>
+        <div id="results" class="results"></div>
+        <div id="empty-state" class="empty-state" hidden><span>✧</span><h3>還沒有找到符合的成品</h3><p>試著輸入較短的材料名稱，或改查另一種材料。</p></div>
+      </section>
+      <section class="about-data"><h2>資料說明</h2><p>料理配方與用量整理自 <a href="https://trovebbs.com/recipe/" target="_blank" rel="noopener noreferrer">藍色星原配方圖鑑</a>；工藝商品與加工材料整理自 <a href="https://promilia.wiki/home?section=%E5%AE%B6%E5%9B%AD%E4%BA%A7%E5%93%81" target="_blank" rel="noopener noreferrer">星原檔案室家園產品</a>。本頁是玩家查詢工具，資料隨遊戲版本可能變動。</p></section>
+    </main>
+    <footer>星原行商筆記 · 本機試用版 · 非官方工具</footer>
+  </div>
+</body>
+</html>

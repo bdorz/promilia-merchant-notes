@@ -1,0 +1,14 @@
+{
+  "name": "promilia-material-finder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data:build": "node scripts/build-data.mjs",
+    "data:classify": "node scripts/classify-local.mjs",
+    "start": "node server.mjs",
+    "check": "node scripts/check-data.mjs"
+  },
+  "devDependencies": {
+    "opencc-js": "^1.0.5"
+  }
+}
